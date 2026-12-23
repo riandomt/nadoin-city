@@ -1,0 +1,13 @@
+name = "Kirri's Phone"
+filename = "kirrisphone-fabric-1.20.1-1.4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9254290c689cdc91a633c6ac78321e7b684a9670"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10225561
+project-id = 1776168

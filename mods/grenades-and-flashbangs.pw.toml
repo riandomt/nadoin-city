@@ -1,0 +1,13 @@
+name = "Grenades and Flashbangs"
+filename = "sulphur-0.1-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c84adffb0ed6dc4f64f149741dff717ed47c2b6d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7923189
+project-id = 1513482

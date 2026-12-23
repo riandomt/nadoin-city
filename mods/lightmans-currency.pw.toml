@@ -1,0 +1,13 @@
+name = "Lightman's Currency"
+filename = "lightmanscurrency_fabric-1.20.1-1.0.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wvMc8AJt/versions/WUkt6f4K/lightmanscurrency_fabric-1.20.1-1.0.2.4.jar"
+hash-format = "sha512"
+hash = "c206b5e2f92d2b3ea642989f7f05bebac1440622ca4e5c2178801059407e28b3cf64349884f298dac91790e71e071b34be14eb5bd6ffac4a5690ffd56a3e4199"
+
+[update]
+[update.modrinth]
+mod-id = "wvMc8AJt"
+version = "WUkt6f4K"

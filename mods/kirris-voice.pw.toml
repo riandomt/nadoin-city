@@ -1,0 +1,13 @@
+name = "Kirri's Voice"
+filename = "kirrisvoice-fabric-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "00904621e6af6f079de944145551310194bd0221"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9384043
+project-id = 1776114

@@ -1,0 +1,13 @@
+name = "Lock & Block Security"
+filename = "LockAndBlock-0.10.2+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CoXJchqF/versions/zteH7l3U/LockAndBlock-0.10.2%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "63edfb2687eea4e4a8f3dbc6bb13d5d6b69e5933c247e011c353f2c3d754efcdb9b40355ea42f8f1a3e78cde753da5e33baeb09292c1211373c6721954377656"
+
+[update]
+[update.modrinth]
+mod-id = "CoXJchqF"
+version = "zteH7l3U"

@@ -1,0 +1,13 @@
+name = "Gabou's Libs"
+filename = "gaboulibs-fabric-1.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N8aGZtvj/versions/KGURflL2/gaboulibs-fabric-1.9.jar"
+hash-format = "sha512"
+hash = "a7d68e63e093cc12e2628a27e1ffac6c3ee4b8804696855d98c88daa882cf8b0060e61704320ca2ad82dfa1eb66e6b683b680563474e8c47c0846a9446147b8f"
+
+[update]
+[update.modrinth]
+mod-id = "N8aGZtvj"
+version = "KGURflL2"

@@ -1,0 +1,13 @@
+name = "Quick Skin"
+filename = "Quick Skin - Fabric - 1.20.1-5.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zAIE84Ch/versions/TMKTkixd/Quick%20Skin%20-%20Fabric%20-%201.20.1-5.1.0.jar"
+hash-format = "sha512"
+hash = "58f159b03c8f48adc4588f19790330d73a691b71071fac281f764b45816b7ab37bc61ebdf18fbc37f5b67810550e6cdcb16fe691b7420b420529563179e3c8c2"
+
+[update]
+[update.modrinth]
+mod-id = "zAIE84Ch"
+version = "TMKTkixd"

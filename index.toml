@@ -15,11 +15,6 @@ hash = "8d4062c1773719f1e07818d27233ce07c9caf65dd52f9263c4699519dcf02ffa"
 metafile = true
 
 [[files]]
-file = "mods/blood-n-particles-mod.pw.toml"
-hash = "0c58ae459c524ac2ce8f213af9d65cfc08dda133ca036461937de8f92ffa163e"
-metafile = true
-
-[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "edbe081d671614e583cda6858445439ac100415b77e8756d2f80dd8a36443e16"
 metafile = true

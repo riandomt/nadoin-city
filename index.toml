@@ -5,37 +5,9 @@ file = "README.md"
 hash = "fb3146629fae66a7de7505c9033845ccc1e26ef40c4655882ed5e6168bd484ae"
 
 [[files]]
-file = "mods/Blood N' Particles v1.4.0 - Fabric 1.20.1.jar"
-hash = "4a8d56b3fccffba763492367b89271c8391ca7d274e3cdc0fcac8c51c400d506"
-
-[[files]]
-file = "mods/LockAndBlock-0.10.2+1.20.1.jar"
-hash = "90cf2545786ca1aa50d2f50a8c9eab4b136cd0b6b58ada0484ce3ab70a729c1b"
-
-[[files]]
-file = "mods/Quick Skin - Fabric - 1.20.1-5.1.0.jar"
-hash = "4d4292863ffd669f2586de15a370b69b7861b8c7630b941fcf61814a6abf8c93"
-
-[[files]]
-file = "mods/Saros-Road-Signs-Fabric-1.20.1-4.16.jar"
-hash = "d25012cfbd1bea973bf66a48cd489c06e50b186fda71db74c2b337d182f2e40f"
-
-[[files]]
-file = "mods/SimpleAnimatedGuns-1.20.1-v1.3-BETA-4.jar"
-hash = "4c2a1cca56cb95e8e525a41e5ca9629d76b086980638510db89451adb62b3af0"
-
-[[files]]
-file = "mods/architectury-9.2.14-fabric.jar"
-hash = "bd7a7032bedb2ff96c6991a846a44c857336a51442a105f5859017e8ba9d1321"
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "2492a7266fab4c2ff411612180974b98510afb66a18e640f4de63ad615dd1e9e"
 metafile = true
-
-[[files]]
-file = "mods/automobility-0.4.2+1.20.1-fabric.jar"
-hash = "c92e4b3936dbb29009cb32b7954bbf9b7b2b2026018897070f863f4e01bcc30a"
 
 [[files]]
 file = "mods/automobility.pw.toml"
@@ -46,14 +18,6 @@ metafile = true
 file = "mods/blood-n-particles-mod.pw.toml"
 hash = "c0b98548eadbd57340bfd6aef4804bb1d8c2bcf9a68d53191df22ac367e9cc8c"
 metafile = true
-
-[[files]]
-file = "mods/corpsegraves-1.1.0+1.20.1.jar"
-hash = "ba33331ab4ae20a29692f011cdf75b2c794b76d909a4b69318934213246583e0"
-
-[[files]]
-file = "mods/fabric-api-0.92.13+1.20.1.jar"
-hash = "a3800ddf4f17e659702a3dd3df7cf8422d7362be257bbe56770b530487f682ca"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
@@ -71,30 +35,14 @@ hash = "86cbfa8adbbb8be527f95aca49b427f892aa780773df141dfd7f4ffd02740bbd"
 metafile = true
 
 [[files]]
-file = "mods/ferritecore-6.0.1-fabric.jar"
-hash = "c7ba1118a05b2da900d1c369fbe1017a3e3ec3cafe5e51398b851279b9becf24"
-
-[[files]]
-file = "mods/framework-fabric-1.20.1-0.8.0.jar"
-hash = "fb35570ec10ad863a391c3da969d2555f72bb75aa02fc0d12c504f7362a00f7a"
-
-[[files]]
 file = "mods/framework.pw.toml"
 hash = "3596b8f358215c756a84c01a0ee87f99354f0a0f7143691f36ab0dd9076539fb"
 metafile = true
 
 [[files]]
-file = "mods/gaboulibs-fabric-1.9.jar"
-hash = "45605970c990cceada9b3bf59239d8a200222e654c2db0f461ebf20c6639f588"
-
-[[files]]
 file = "mods/gabous-libs.pw.toml"
 hash = "188cefde308a92d4dbfe1c9661703be856ef19b1f6d5a1bc1b1a1bfc19fda4dd"
 metafile = true
-
-[[files]]
-file = "mods/geckolib-fabric-1.20.1-4.8.6.jar"
-hash = "4c323e8e0c318827cc2fc06f06e4abd3cd84c0e08a7ca73a11ad6d72d21c6727"
 
 [[files]]
 file = "mods/geckolib.pw.toml"
@@ -105,10 +53,6 @@ metafile = true
 file = "mods/grenades-and-flashbangs.pw.toml"
 hash = "6ee411cd931c683ea0fe8335a7f478ea2ce3c9f9411940b285093365a37fc514"
 metafile = true
-
-[[files]]
-file = "mods/identity-2.7.1-1.20.1-fabric.jar"
-hash = "0c6e8c077bb4a764aa6fde7b9d8a9ac3640f222dff509549f6de896b7d973fc4"
 
 [[files]]
 file = "mods/identity.pw.toml"
@@ -126,14 +70,6 @@ hash = "f62e99a22854616567a6ec7d024f912ee0ae873939ce2ef5bc9052814473dead"
 metafile = true
 
 [[files]]
-file = "mods/immersive_aircraft-1.5.0+1.20.1-fabric.jar"
-hash = "42dba245ecd85dc25985b37cdc56d9df95908995dc0960c3521bbc12863d128e"
-
-[[files]]
-file = "mods/immersive_paintings-0.6.13+1.20.1-fabric.jar"
-hash = "ecd7ef5e513e8f6b74bb3ed045f235deef83c1e469bf34d73885662c91511434"
-
-[[files]]
 file = "mods/kirris-phone.pw.toml"
 hash = "9f82eee14e98ed04bcdd84137616f3cc910581b699f66ae0c5575d71458ce1bf"
 metafile = true
@@ -142,18 +78,6 @@ metafile = true
 file = "mods/kirris-voice.pw.toml"
 hash = "e5546ff9f605b71fd74804b7eb7a019b90ab9582164ddfe52e501dec6a82f8e9"
 metafile = true
-
-[[files]]
-file = "mods/kirrisphone-fabric-1.20.1-1.4.2.jar"
-hash = "3a37ea776a8a55ec22698555f05b2f6b8697b11247c2334cc7b05ff95291fa73"
-
-[[files]]
-file = "mods/kirrisvoice-fabric-1.20.1-1.0.0.jar"
-hash = "1d555ea7956f6fe85d4e66ed961324a16c1f9d21b04c99e91301c27e9abc7198"
-
-[[files]]
-file = "mods/lavender-0.1.9+1.20.jar"
-hash = "3f0329a0f7133ed2d854a6a739de1ecbc93c1b563f00c911243689b912a96795"
 
 [[files]]
 file = "mods/lavender.pw.toml"
@@ -166,14 +90,6 @@ hash = "336226c065c1ac0ec56c254d48630aa13c8b10bb8ab35f8fd2c703d1e6cd7cce"
 metafile = true
 
 [[files]]
-file = "mods/lightmanscurrency_fabric-1.20.1-1.0.2.4.jar"
-hash = "0eaf7edc8fb78d659f9b57183b0f0e3523b17087afe8c7a1d88aaf4a5c25c5ff"
-
-[[files]]
-file = "mods/lithium-fabric-mc1.20.1-0.11.4.jar"
-hash = "76133efe92aea907cf75562d9e26517deb170e2580e1ecd4979da2c8902de782"
-
-[[files]]
 file = "mods/lithium.pw.toml"
 hash = "c8695e51366b601c5e9118a5d5650d234cc25fc8d1f90ebd186c17c199ba7fca"
 metafile = true
@@ -184,36 +100,14 @@ hash = "5acd8466be11518e3fb1500734b9c8961de2d62551d6be8d518a967a7b568682"
 metafile = true
 
 [[files]]
-file = "mods/mcqoy.pw.toml"
-hash = "21e7b044769bec86617cb335296c1ab8c44b2ff374a8c3b214fea8e23466786b"
-metafile = true
-
-[[files]]
-file = "mods/midnightlib-fabric-1.9.3+1.20.1.jar"
-hash = "0076f2fbd47c1a13df7ed83a7a4058a488d1cab0dd2c44373cfdb3a5c6c35629"
-
-[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "294d861cc790f343244aa754fdd1279974baebf1d5db6be4f71db2e0215a1484"
 metafile = true
 
 [[files]]
-file = "mods/modmenu-7.2.2.jar"
-hash = "a041b0f0305ffa5eb90120aa23768e1cfbb27583904b1751e3783c0f69382f1a"
-
-[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "66d1b7bc973830475a7bae8a5b823ec42fbc1ed1f4d4c514f1e6a21b20177810"
 metafile = true
-
-[[files]]
-file = "mods/mrcrayfishs-furniture-mod-tools-refurbished.pw.toml"
-hash = "daf91b2f29b996c9593efe4b7e43bd8785fa97f7aa3a7af803a24850a74a9b4d"
-metafile = true
-
-[[files]]
-file = "mods/owo-lib-0.11.2+1.20.jar"
-hash = "1c249c30d3e50bba5cb35e0c3acebf4bd5f969bd33402de2f3a6a619fd688d12"
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
@@ -231,17 +125,9 @@ hash = "0cd339450fbb74cebddfc4aa9599a98d0bdc9dc0e3a82d9d5456007127f94d2d"
 metafile = true
 
 [[files]]
-file = "mods/refurbished_furniture-fabric-1.20.1-1.0.20.jar"
-hash = "0d285cd5f2b54d46b9cd3290d3228ec1b5364157067a511c0f3effd91afd08e3"
-
-[[files]]
 file = "mods/saros-road-signs.pw.toml"
 hash = "bb8a9eda60c76aacd6fa690bd0b12b390110b021b1d7fbbf3c1c2d43c6db5f7d"
 metafile = true
-
-[[files]]
-file = "mods/sodium-fabric-0.5.13+mc1.20.1.jar"
-hash = "688c26029ce69f0b1f7cf936866656ca6723228ac46c4aef5b5f793b1e6abd22"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -249,22 +135,9 @@ hash = "ecf8e1df2361e5f1d090f83eee16c449ff1021dfb2da46474a72726406d5d535"
 metafile = true
 
 [[files]]
-file = "mods/sulphur-0.1-1.20.1.jar"
-hash = "7f2a27e92ff44f28db873e9c9ac43f9dcce5a84c026ac1e5d0009ec283af1d90"
-
-[[files]]
-file = "mods/surveyor.pw.toml"
-hash = "fb69c986964628b74a5287f8128f17d1f1fb4aef9c18e610cbb389bfe6dddb47"
-metafile = true
-
-[[files]]
 file = "mods/worldedit-cui.pw.toml"
 hash = "23aa2284586134615ce6ac95d04c2f4612b3e9ee9b754deb8c851c5c1d46a1a5"
 metafile = true
-
-[[files]]
-file = "mods/worldedit-mod-7.2.15.jar"
-hash = "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
 
 [[files]]
 file = "mods/worldedit.pw.toml"

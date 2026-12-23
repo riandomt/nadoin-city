@@ -1,0 +1,121 @@
+hash-format = "sha256"
+
+[[files]]
+file = "README.md"
+hash = "fb3146629fae66a7de7505c9033845ccc1e26ef40c4655882ed5e6168bd484ae"
+
+[[files]]
+file = "mods/Blood N' Particles v1.4.0 - Fabric 1.20.1.jar"
+hash = "4a8d56b3fccffba763492367b89271c8391ca7d274e3cdc0fcac8c51c400d506"
+
+[[files]]
+file = "mods/LockAndBlock-0.10.2+1.20.1.jar"
+hash = "90cf2545786ca1aa50d2f50a8c9eab4b136cd0b6b58ada0484ce3ab70a729c1b"
+
+[[files]]
+file = "mods/Quick Skin - Fabric - 1.20.1-5.1.0.jar"
+hash = "4d4292863ffd669f2586de15a370b69b7861b8c7630b941fcf61814a6abf8c93"
+
+[[files]]
+file = "mods/Saros-Road-Signs-Fabric-1.20.1-4.16.jar"
+hash = "d25012cfbd1bea973bf66a48cd489c06e50b186fda71db74c2b337d182f2e40f"
+
+[[files]]
+file = "mods/SimpleAnimatedGuns-1.20.1-v1.3-BETA-4.jar"
+hash = "4c2a1cca56cb95e8e525a41e5ca9629d76b086980638510db89451adb62b3af0"
+
+[[files]]
+file = "mods/WorldEditCUI-1.20+01.jar"
+hash = "f3fdee50b6a493c102a65655907a43939012a710adb17e9fc46815cc6ad102c1"
+
+[[files]]
+file = "mods/architectury-9.2.14-fabric.jar"
+hash = "bd7a7032bedb2ff96c6991a846a44c857336a51442a105f5859017e8ba9d1321"
+
+[[files]]
+file = "mods/automobility-0.4.2+1.20.1-fabric.jar"
+hash = "c92e4b3936dbb29009cb32b7954bbf9b7b2b2026018897070f863f4e01bcc30a"
+
+[[files]]
+file = "mods/corpsegraves-1.1.0+1.20.1.jar"
+hash = "ba33331ab4ae20a29692f011cdf75b2c794b76d909a4b69318934213246583e0"
+
+[[files]]
+file = "mods/fabric-api-0.92.13+1.20.1.jar"
+hash = "a3800ddf4f17e659702a3dd3df7cf8422d7362be257bbe56770b530487f682ca"
+
+[[files]]
+file = "mods/ferritecore-6.0.1-fabric.jar"
+hash = "c7ba1118a05b2da900d1c369fbe1017a3e3ec3cafe5e51398b851279b9becf24"
+
+[[files]]
+file = "mods/framework-fabric-1.20.1-0.8.0.jar"
+hash = "fb35570ec10ad863a391c3da969d2555f72bb75aa02fc0d12c504f7362a00f7a"
+
+[[files]]
+file = "mods/gaboulibs-fabric-1.9.jar"
+hash = "45605970c990cceada9b3bf59239d8a200222e654c2db0f461ebf20c6639f588"
+
+[[files]]
+file = "mods/geckolib-fabric-1.20.1-4.8.6.jar"
+hash = "4c323e8e0c318827cc2fc06f06e4abd3cd84c0e08a7ca73a11ad6d72d21c6727"
+
+[[files]]
+file = "mods/identity-2.7.1-1.20.1-fabric.jar"
+hash = "0c6e8c077bb4a764aa6fde7b9d8a9ac3640f222dff509549f6de896b7d973fc4"
+
+[[files]]
+file = "mods/immersive_aircraft-1.5.0+1.20.1-fabric.jar"
+hash = "42dba245ecd85dc25985b37cdc56d9df95908995dc0960c3521bbc12863d128e"
+
+[[files]]
+file = "mods/immersive_paintings-0.6.13+1.20.1-fabric.jar"
+hash = "ecd7ef5e513e8f6b74bb3ed045f235deef83c1e469bf34d73885662c91511434"
+
+[[files]]
+file = "mods/kirrisphone-fabric-1.20.1-1.4.2.jar"
+hash = "3a37ea776a8a55ec22698555f05b2f6b8697b11247c2334cc7b05ff95291fa73"
+
+[[files]]
+file = "mods/kirrisvoice-fabric-1.20.1-1.0.0.jar"
+hash = "1d555ea7956f6fe85d4e66ed961324a16c1f9d21b04c99e91301c27e9abc7198"
+
+[[files]]
+file = "mods/lavender-0.1.9+1.20.jar"
+hash = "3f0329a0f7133ed2d854a6a739de1ecbc93c1b563f00c911243689b912a96795"
+
+[[files]]
+file = "mods/lightmanscurrency_fabric-1.20.1-1.0.2.4.jar"
+hash = "0eaf7edc8fb78d659f9b57183b0f0e3523b17087afe8c7a1d88aaf4a5c25c5ff"
+
+[[files]]
+file = "mods/lithium-fabric-mc1.20.1-0.11.4.jar"
+hash = "76133efe92aea907cf75562d9e26517deb170e2580e1ecd4979da2c8902de782"
+
+[[files]]
+file = "mods/midnightlib-fabric-1.9.3+1.20.1.jar"
+hash = "0076f2fbd47c1a13df7ed83a7a4058a488d1cab0dd2c44373cfdb3a5c6c35629"
+
+[[files]]
+file = "mods/modmenu-7.2.2.jar"
+hash = "a041b0f0305ffa5eb90120aa23768e1cfbb27583904b1751e3783c0f69382f1a"
+
+[[files]]
+file = "mods/owo-lib-0.11.2+1.20.jar"
+hash = "1c249c30d3e50bba5cb35e0c3acebf4bd5f969bd33402de2f3a6a619fd688d12"
+
+[[files]]
+file = "mods/refurbished_furniture-fabric-1.20.1-1.0.20.jar"
+hash = "0d285cd5f2b54d46b9cd3290d3228ec1b5364157067a511c0f3effd91afd08e3"
+
+[[files]]
+file = "mods/sodium-fabric-0.5.13+mc1.20.1.jar"
+hash = "688c26029ce69f0b1f7cf936866656ca6723228ac46c4aef5b5f793b1e6abd22"
+
+[[files]]
+file = "mods/sulphur-0.1-1.20.1.jar"
+hash = "7f2a27e92ff44f28db873e9c9ac43f9dcce5a84c026ac1e5d0009ec283af1d90"
+
+[[files]]
+file = "mods/worldedit-mod-7.2.15.jar"
+hash = "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"

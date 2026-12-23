@@ -1,0 +1,13 @@
+name = "Nadoin City"
+author = "Dorian Mittou"
+version = "26.12.23"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "94ee3c5ea19771ff787a5e44f8e5d061c9495561d3b293b81c77338fef83b275"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.20.1"

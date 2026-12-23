@@ -1,0 +1,13 @@
+name = "Blood N' Particles Mod"
+filename = "Blood N' Particles v1.4.0 - Fabric 1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "95385f9149d81af45183f631016eca97859dc0ec"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6850965
+project-id = 1149589

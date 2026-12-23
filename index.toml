@@ -15,6 +15,11 @@ hash = "8d4062c1773719f1e07818d27233ce07c9caf65dd52f9263c4699519dcf02ffa"
 metafile = true
 
 [[files]]
+file = "mods/blood-n-particles-mod.pw.toml"
+hash = "c0b98548eadbd57340bfd6aef4804bb1d8c2bcf9a68d53191df22ac367e9cc8c"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "edbe081d671614e583cda6858445439ac100415b77e8756d2f80dd8a36443e16"
 metafile = true
@@ -138,3 +143,11 @@ metafile = true
 file = "mods/worldedit.pw.toml"
 hash = "810c63c5de675c9cb2f29c4e63231ae4d35d83f906d3279ac5c7a83132fe387c"
 metafile = true
+
+[[files]]
+file = "pw.sh"
+hash = "630091b1a6f4aef5eb9265af1d41e85bef560442fe66f1df48537672a3d96651"
+
+[[files]]
+file = "script.sh"
+hash = "6e4576d7cf1d811aeb32853b7d465d3ab0ee77c52588a6c191eeaa50f5175e57"
